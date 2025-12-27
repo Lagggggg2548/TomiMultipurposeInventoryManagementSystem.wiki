@@ -1,0 +1,1 @@
+This is a google slide link that contains the initial sketch for the project GUI
